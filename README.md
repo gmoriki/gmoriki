@@ -1,47 +1,13 @@
-<!-- 1. GitHub usernameを変更 -->
-<div align="right">
-  <img src="https://komarev.com/ghpvc/?username=gmoriki" />
-</div>
+## 森木銀河 / Ginga Moriki
 
+大学で働く人の学びと、組織のAIガバナンスを支援しています。研修・講演、教材やWebツールの制作、ガイドライン策定に取り組んでいます。
 
-<!-- 2. プロフィールや連絡先を変更 -->
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> Hi there
+### 公開している主なもの
 
-- 🌱 I’m currently learning Human AI Interaction!
-- 📫 How to reach me: [Twitter - @pogohopper8](https://twitter.com/pogohopper8)
-- 📫 about my research: [Researchmap - 森木銀河](https://researchmap.jp/gmoriki)
-<br>
+- [aramashi](https://github.com/gmoriki/aramashi) — 大学関係者とAIのための高等教育政策ログ・読み取り専用MCP（[aramashi.app](https://aramashi.app)）
+- [Prompt4Us](https://github.com/gmoriki/Prompt4Us) — 大学職員のためのプロンプトガイド（[promptforus.com](https://promptforus.com)）
+- [higher-ed-ai-skills](https://github.com/gmoriki/higher-ed-ai-skills) — 大学業務のAI活用を `skill.md` 形式で構造化した公開スキル集
+- [sangaku-dashboard](https://github.com/gmoriki/sangaku-dashboard) — 文部科学省「産学連携等実施状況調査」の可視化・比較ダッシュボード（[unifactbook.pages.dev](https://unifactbook.pages.dev/)）
+- [mado-web](https://github.com/gmoriki/mado-web) — ブラウザ完結でMarkdownを閲覧・共有するツール（[mado-web.com](https://mado-web.com)）
 
-
-<!-- 3. 好きな技術スタックに変更 -->
-<!-- ライトモート：theme=light, ダークモート：theme=dark -->
-<!-- アイコンの選択肢一覧：https://arc.net/l/quote/zizyykfh -->
-## 🌱 Skills
-<img alt="my skills" src="https://skillicons.dev/icons?theme=dark&perline=7&i=python,docker,vscode,md,html,css,js" />
-<br>
-
-
-<!-- 4. GitHub usernameを変更, 2箇所 -->
-<!-- ライトモート：theme=light, ダークモート：theme=vue-dark  -->
-## 🏃‍♀️ Activities
-<div align="left"> 
-  <img alt="Top Langs" height="170px" src="https://github-readme-stats.vercel.app/api?username=gmoriki&theme=vue-dark&layout=compact" />
-  <img alt="github stats" height="170px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gmoriki&theme=vue-dark&layout=compact" />
-</div>
-
-
-<!--
-This repository is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
+[gmoriki.com](https://gmoriki.com) · [note](https://note.com/pogohopper8) · [X (@pogohopper8)](https://x.com/pogohopper8) · [researchmap](https://researchmap.jp/gmoriki)
